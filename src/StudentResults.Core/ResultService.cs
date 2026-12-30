@@ -1,0 +1,21 @@
+﻿using System;
+
+namespace StudentResults.Core
+{
+    public class ResultService
+    {
+        public Func<int, string> CalculateGrade = marks =>
+        {
+            if (marks >= 90)
+                return "A+";
+            else if (marks >= 80)
+                return "A";
+            else if (marks >= 70)
+                return "B";
+            else if (marks >= 50)
+                return "C";
+            else
+                return "Fail";
+        };
+    }
+}
